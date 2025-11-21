@@ -1,0 +1,72 @@
+# Arduino
+*.hex
+*.elf
+*.bin
+*.eep
+*.o
+*.d
+*.su
+*.cache
+*.flags
+.build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# MicroPython
+*.mpy
+frozen_mpy/
+*.frozen.py
+
+# ESP32 specific
+sdkconfig
+sdkconfig.old
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# Libraries (if you don't want to commit library files)
+libs/
+!libs/.gitkeep
+
